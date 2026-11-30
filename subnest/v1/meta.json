@@ -1,18 +1,18 @@
 {
   "schemaVersion": 4,
-  "version": 15,
-  "updatedAt": "2026-11-23",
+  "version": 16,
+  "updatedAt": "2026-11-30",
   "services": 500,
   "plans": 725,
   "prices": 765,
   "files": {
     "services.min.json": {
-      "sha256": "6f9863fe37ed31e6329eb3fab6aed984a2b19425856a9d15f318b4d7656fe305",
+      "sha256": "046f9ac8acacd2dfbb1f9d93e9e71564fe1829c8cebb46f887e316fd955f71f0",
       "bytes": 280500,
       "url": "https://phamphuongphuongnd.github.io/catalog/subnest/v1/services.min.json"
     },
     "services.json": {
-      "sha256": "1f17f4f92df2329c5f7d09123cfc36249b52c3da24cfdfc6f178d1c0ac18b314",
+      "sha256": "c9791d7f6a6437dfa45bfb84756226c10c42169ba626cddc0e14833f63cddcdc",
       "bytes": 576961,
       "url": "https://phamphuongphuongnd.github.io/catalog/subnest/v1/services.json"
     }
